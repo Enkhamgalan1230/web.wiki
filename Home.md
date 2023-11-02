@@ -1,6 +1,6 @@
 Welcome to the Website wiki!
 
-##My Design:
+## My Design:
 
 The targeted audience for my website is made up of individuals who enjoy working out at the gym. My website will assist anyone who is struggling to start a huge journey or a new interest but has no idea where to begin, much like I did a year ago. My website will accept CVs or employment inquiries through email. It will have 6 pages and cover topics including coaching, designing a unique customised programme for each customer, supplements, apparel, and gym equipment.
 
